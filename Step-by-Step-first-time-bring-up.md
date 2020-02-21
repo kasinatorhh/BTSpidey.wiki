@@ -14,12 +14,26 @@ It programs the Bluetooth device:
 2. UART to 57600 Baud
 3. Bluetooth name to "SPIDEY"
 
-# Step 2 Check FullScale Moves:
-As you can put the Servo horns in 21 angles onto the servo, you might miss some Movement range by hammering a leg part mechanically against body or other parts.
-For each servo (0. , 1, 2, ... 11):
-`g 0. 100` Moves to Min-Scale
-`g 0. 555` Moves to Max-Scale
-`g 0. 300` Moves to something in the middle
-`g 0. 0.` Poweroff the servo (when going to the next Servo)
+# Step 2 Check FullScale Moves (Lowest Level Servo Control):
+As you can mount the Servo Horns in 21 angles on the servo, you might loose some Movement range by hammering a leg part mechanically against body or other parts.
+So this part is to check if you need to remount the servo horn in a different angle to the servo:
+For each servo (0. , 1, 2, ... 11):<br>
+`g 0. 100` Moves to Min-Scale<br>
+`g 0. 555` Moves to Max-Scale<br>
+`g 0. 300` Moves to something in the middle<br>
+`g 0. 0.` Poweroff the servo (when going to the next Servo)<br>
+Note: The Thibia should move as on the picture on Thingyverse overview, and 90° down. That is the only servo that might not hit against the body.
+
+# Step 3 Unprotect EEPROM updates:
+Communication when going through the noise of the Servo Environment, and collecting the UART bits via Interrupt Service Routines, the communication might be corrupted. So I installed a write protection mechanism to not loose all the values you record in the next part, when using "dumb" remote controlls.<br>
+Type in `UNPROTECT`. This removes Write Protection from EEPROM.
+# Step 4 Find Calibration Values:
+If you can have enough movement capability between the mechanical endstops, you should Calibrate the servos.<br>
+So type in: <br>
+`g 0. 120`<br>... until you find a value reflecting on of these conditions:
+* Mechanical Endstop.
+Select a value that the parts NOT YET collide. (if it's around 100, save this 
+
+Repeat this for all servos. Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right timings.
 
 Manually move the Legs Up. This should work without extensive power when using the servos I provided.

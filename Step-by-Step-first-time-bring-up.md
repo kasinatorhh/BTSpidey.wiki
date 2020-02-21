@@ -27,6 +27,7 @@ Note: The Thibia should move as on the picture on Thingyverse overview, and 90°
 # Step 3 Unprotect EEPROM updates:
 Communication when going through the noise of the Servo Environment, and collecting the UART bits via Interrupt Service Routines, the communication might be corrupted. So I installed a write protection mechanism to not loose all the values you record in the next part, when using "dumb" remote controlls.<br>
 Type in `UNPROTECT`. This removes Write Protection from EEPROM.
+
 # Step 4 Find Calibration Values:
 If you can have enough movement capability between the mechanical endstops, you should Calibrate the servos.<br>
 So type in: <br>
@@ -34,17 +35,27 @@ So type in: <br>
 * Mechanical Endstop
 Select a value that the parts NOT YET collide.
 If it's in the range of 100/200, save this by N <servonumber> <Value found>, e.g. `N 0. 120`<br>
-If it's in the range of 400/500, save this by M <servonumber> <Value found>, e.g. `M 4 451<br>
+If it's in the range of 400/500, save this by M <servonumber> <Value found>, e.g. `M 4 451`<br>
 * Reference Angles
 The Software uses two Reference Angles: 0° and 90°.<br>
 All 0° of the Servos are shown on the picture on thingyverse. <br>
 If you found a 0° angle, save it by sending r <servonumber> <value found>, e.g. `r 2 230`<br>
 90° angles are:<br>
-* Coxa: when moving rectangular to front or back.
-* Thibia: showing straight DOWN
-* Femur: reaching out, directly before hitting the Thibia with the short horn
+Coxa: when moving rectangular to front or back.<br>
+Thibia: showing straight DOWN<br>
+Femur: reaching out, directly before hitting the Thibia with the short horn<br>
 If you found a 90° angle, save it by sending R <servonumber> <value found>, e.g. `R 2 450`<br>
 
-Repeat this for all servos. Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right timings.
+Go through all servos. Don't forget to send the `g <servonumber> 0` to disable it.
+Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right Servo timings vs. expected angle. This way we cancel out nonlinearity of Servos and direction differences.
 
-Manually move the Legs Up. This should work without extensive power when using the servos I provided.
+# Try your first moves 
+* `O` Stand up
+* `o` Sit down
+* `l` turn left
+* `m` turn right
+* `f` step forward
+* `p` step backward<br>
+other moves are shown on the connect string or when a unknown command was sent.
+# Protect your values
+After the values are working nice, protect them from accidential overwrites by sending `PROTECT` to the Spider.

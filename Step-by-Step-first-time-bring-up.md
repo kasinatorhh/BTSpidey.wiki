@@ -31,8 +31,19 @@ Type in `UNPROTECT`. This removes Write Protection from EEPROM.
 If you can have enough movement capability between the mechanical endstops, you should Calibrate the servos.<br>
 So type in: <br>
 `g 0. 120`<br>... until you find a value reflecting on of these conditions:
-* Mechanical Endstop.
-Select a value that the parts NOT YET collide. (if it's around 100, save this 
+* Mechanical Endstop
+Select a value that the parts NOT YET collide.
+If it's in the range of 100/200, save this by N <servonumber> <Value found>, e.g. `N 0. 120`<br>
+If it's in the range of 400/500, save this by M <servonumber> <Value found>, e.g. `M 4 451<br>
+* Reference Angles
+The Software uses two Reference Angles: 0° and 90°.<br>
+All 0° of the Servos are shown on the picture on thingyverse. <br>
+If you found a 0° angle, save it by sending r <servonumber> <value found>, e.g. `r 2 230`<br>
+90° angles are:<br>
+*Coxa: when moving rectangular to front or back.
+*Thibia: showing straight DOWN
+*Femur: reaching out, directly before hitting the Thibia with the short horn
+If you found a 90° angle, save it by sending R <servonumber> <value found>, e.g. `R 2 450`<br>
 
 Repeat this for all servos. Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right timings.
 

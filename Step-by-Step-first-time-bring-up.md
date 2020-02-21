@@ -50,7 +50,7 @@ Go through all servos. Don't forget to send the `g <servonumber> 0` to disable i
 Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right Servo timings vs. expected angle. This way we cancel out nonlinearity of Servos and direction differences.
 
 # Step 5 try simultaneous moves
-y <Axis> <Value>.
+`y <Axis> <Value>`
 Axis:
 * `0` Coxa
 * `1` Thibia

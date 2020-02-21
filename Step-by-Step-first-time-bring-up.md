@@ -40,9 +40,9 @@ The Software uses two Reference Angles: 0° and 90°.<br>
 All 0° of the Servos are shown on the picture on thingyverse. <br>
 If you found a 0° angle, save it by sending r <servonumber> <value found>, e.g. `r 2 230`<br>
 90° angles are:<br>
-*Coxa: when moving rectangular to front or back.
-*Thibia: showing straight DOWN
-*Femur: reaching out, directly before hitting the Thibia with the short horn
+* Coxa: when moving rectangular to front or back.
+* Thibia: showing straight DOWN
+* Femur: reaching out, directly before hitting the Thibia with the short horn
 If you found a 90° angle, save it by sending R <servonumber> <value found>, e.g. `R 2 450`<br>
 
 Repeat this for all servos. Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right timings.

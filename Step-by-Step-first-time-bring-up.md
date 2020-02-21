@@ -54,7 +54,7 @@ y <Axis> <Value>.
 Axis:
 * `0` Coxa
 * `1` Thibia
-* `2` Femur
+* `2` Femur<br>
 Value:
 * `-90` Minus 90° 
 * `0` Reference Position

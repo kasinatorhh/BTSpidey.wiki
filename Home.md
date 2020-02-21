@@ -7,5 +7,5 @@ These setup steps must be repeated, when swapping the Arduino Nano.
 [Step by step Head Assembly](https://github.com/kasinatorhh/BTSpidey/wiki/Step-by-Step-Head-Assembly)<br>
 [Step by step Body Assembly](https://github.com/kasinatorhh/BTSpidey/wiki/Step-by-Step-Body-Assembly)<br>
 [Step by step bring up](https://github.com/kasinatorhh/BTSpidey/wiki/Step-by-Step-first-time-bring-up)<br>
-[Software on Android](https://github.com/kasinatorhh/BTSpidey/wiki/Android-Software)
-[Software for RemoteControl Stick](https://github.com/kasinatorhh/BTSpidey/wiki/Software-for-Remote-Control-Stick)
+[Software on Android](https://github.com/kasinatorhh/BTSpidey/wiki/Android-Software)<br>
+[Software for RemoteControl Stick](https://github.com/kasinatorhh/BTSpidey/wiki/Software-for-Remote-Control-Stick)<br>

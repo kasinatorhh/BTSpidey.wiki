@@ -49,7 +49,7 @@ If you found a 90° angle, save it by sending R <servonumber> <value found>, e.g
 Go through all servos. Don't forget to send the `g <servonumber> 0` to disable it.
 Note: Some servos move up, some move down. This is normal and compensated by the Servocalibration as you teach the right Servo timings vs. expected angle. This way we cancel out nonlinearity of Servos and direction differences.
 
-# Try your first moves 
+# Step 5 Try your first moves 
 * `O` Stand up
 * `o` Sit down
 * `l` turn left
@@ -57,5 +57,6 @@ Note: Some servos move up, some move down. This is normal and compensated by the
 * `f` step forward
 * `p` step backward<br>
 other moves are shown on the connect string or when a unknown command was sent.
-# Protect your values
+# Step 6 Protect your values
 After the values are working nice, protect them from accidential overwrites by sending `PROTECT` to the Spider.
+If something gets broken and you replace a servo, repeat the steps for the new servo.

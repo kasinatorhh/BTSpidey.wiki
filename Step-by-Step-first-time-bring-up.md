@@ -14,7 +14,7 @@ It programs the Bluetooth device:
 2. UART to 57600 Baud
 3. Bluetooth name to "SPIDEY"
 
-# Step 2 Check FullScale Angles (Lowest Level Control):
+# Step 2 Check FullScale Angles (RAW Servo Control):
 As you can mount the Servo Horns in 21 angles on the servo, you might loose some Movement range by hammering a leg part mechanically against body or other parts.
 So this part is to check if you need to remount the servo horn in a different angle to the servo:
 For each servo (0. , 1, 2, ... 11):<br>

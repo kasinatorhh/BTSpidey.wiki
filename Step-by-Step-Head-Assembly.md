@@ -19,3 +19,4 @@ HC-05 Bluetooth Device:
 1. 2kOhm Resistors to GND (middle contact), RXD and EN as shown in picture below.
 2. leave the GND wire long as shown
 ![Ardiuno](https://github.com/kasinatorhh/BTSpidey/raw/master/Design/images/20200117_161942.jpg)
+![Ardiuno](https://github.com/kasinatorhh/BTSpidey/raw/master/Design/images/20200117_161948.jpg)

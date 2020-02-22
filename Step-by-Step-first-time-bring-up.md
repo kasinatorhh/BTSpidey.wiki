@@ -22,7 +22,7 @@ For each servo (0. , 1, 2, ... 11):<br>
 `g 0. 555` Moves to Max-Scale<br>
 `g 0. 300` Moves to something in the middle<br>
 `g 0. 0.` Poweroff the servo (when going to the next Servo)<br>
-Note: The Thibia should move as on the picture on Thingyverse overview, and 90° down. That is the only servo that might not hit against the body.
+Note: The Femur should move as on the picture on Thingyverse overview, and 90° down. That is the only servo that might not hit against the body.
 
 # Step 3 Unprotect EEPROM updates:
 Communication when going through the noise of the Servo Environment, and collecting the UART bits via Interrupt Service Routines, the communication might be corrupted. So I installed a write protection mechanism to not loose all the values you record in the next part, when using "dumb" remote controlls.<br>
@@ -42,8 +42,8 @@ All 0° of the Servos are shown on the picture on thingyverse. <br>
 If you found a 0° angle, save it by sending r <servonumber> <value found>, e.g. `r 2 230`<br>
 90° angles are:<br>
 Coxa: when moving rectangular to front or back.<br>
-Thibia: showing straight DOWN<br>
-Femur: reaching out, directly before hitting the Thibia with the short horn<br>
+Femur: showing straight DOWN<br>
+Thibia: reaching out, directly before hitting the Thibia with the short horn<br>
 If you found a 90° angle, save it by sending R <servonumber> <value found>, e.g. `R 2 450`<br>
 
 Go through all servos. Don't forget to send the `g <servonumber> 0` to disable it.
@@ -53,8 +53,8 @@ Note: Some servos move up, some move down. This is normal and compensated by the
 `y <Axis> <Value>`
 Axis:
 * `0` Coxa
-* `1` Thibia
-* `2` Femur<br>
+* `1` Femur
+* `2` Thibia<br>
 Value:
 * `-90` Minus 90° 
 * `0` Reference Position

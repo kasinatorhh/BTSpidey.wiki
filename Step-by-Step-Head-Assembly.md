@@ -2,7 +2,6 @@ This requires some small soldering experience.
 Assembly has limited area, so I present here the order that I could have had if I thought about it at the beginning ;)
 ![Overview](https://github.com/kasinatorhh/BTSpidey/raw/master/Design/images/Head_Nano.png)
 ![Overview](https://github.com/kasinatorhh/BTSpidey/raw/master/Design/images/SpiderRobot_Steckplatine_B.png)
-WARNING: Description and Schematic might be still inconsistent. Checking this soon. Schematic is "right".
 # Head Assembly Sensor (electrically+mechanical) 
 This is a bit tricky, as the space is limited.
 1. check if and how the MG90-Servo is fitting into the Head.
@@ -24,7 +23,7 @@ HC-05 Bluetooth Device:
 ![Ardiuno](https://github.com/kasinatorhh/BTSpidey/raw/master/Design/images/20200117_161948.jpg)
 # Arduino Nano Preparation:
 1. Solder 1kOhm Resistors to A0 (for EN), D10 (for RX) as shown
-2. put a wire (I used brown) to connect D2+D3+D4, bend it as shown
+2. put a wire (I used brown) to connect D3+D4+D5, bend it as shown
 3. put a wire (I used blue) to D9 (TX), bend as shown
 4. insert a wire (i used resistor remains) into D12
 ![Ardiuno](https://github.com/kasinatorhh/BTSpidey/raw/master/Design/images/20200117_162846.jpg)
